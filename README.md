@@ -1,6 +1,6 @@
 ## Szymon Gąsiński
 
-Electronics engineer based in Łódź, Poland. I design embedded and power electronics: schematics, PCB layout, component selection and manufacturing documentation, from requirements to production files.
+Electronics and Telecommunication engineer based in Łódź, Poland. I design embedded and power electronics: schematics, PCB layout, component selection and manufacturing documentation, from requirements to production files.
 
 Tools: Altium Designer · KiCad · Measurements · Embedded C · Electronics assembly
 
