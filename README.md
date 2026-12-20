@@ -1,16 +1,22 @@
-## Hi there 👋
+## <Szymon Gąsiński>
 
+Electronics engineer based in Łódź, Poland. I design embedded and power electronics: schematics, PCB layout, component selection and manufacturing documentation, from requirements to production files.
+
+Tools: Altium Designer · KiCad · Measurements · Embedded C · Electronics assembly
+Contact: [LinkedIn](www.linkedin.com/in/szymon-gąsiński-018732322) · [Email](szymon.gasinski.tel@gmail.com)
+
+### Hardware Projects
+
+| | Project | Description | Tool | Status |
+| --- | --- | --- | --- | --- |
 <!--
-**szymongasinski/szymongasinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Move each row above this comment when its repository becomes public.
 
-Here are some ideas to get you started:
+| <img src="https://raw.githubusercontent.com/<login>/dcdc-power-module/main/docs/images/render-top.png" width="160"> | [DC/DC Power Module](https://github.com/<login>/dcdc-power-module) | 7–28 V input, synchronous buck 5 V and low-noise 3.3 V LDO, input protection | Altium Designer | Rev A design complete |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Row format for the next projects:
+| <img src="https://raw.githubusercontent.com/<login>/<repo>/main/docs/images/render-top.png" width="160"> | [<Name>](https://github.com/<login>/<repo>) | <one line> | <tool> | <status> |
+
+Repositories: qwiic-sensor-modules, esp32c3-iot-sensor-node, dc-motor-driver,
+rp2040-precision-datalogger, nrf52-ble-coin-cell-tag, isolated-usb-rs485, stm32-tft-control-panel
 -->
