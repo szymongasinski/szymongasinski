@@ -3,6 +3,7 @@
 Electronics engineer based in Łódź, Poland. I design embedded and power electronics: schematics, PCB layout, component selection and manufacturing documentation, from requirements to production files.
 
 Tools: Altium Designer · KiCad · Measurements · Embedded C · Electronics assembly
+
 Contact: [LinkedIn](www.linkedin.com/in/szymon-gąsiński-018732322) · [Email](szymon.gasinski.tel@gmail.com)
 
 ### Hardware Projects
