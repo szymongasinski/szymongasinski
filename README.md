@@ -1,4 +1,4 @@
-## <Szymon Gąsiński>
+## Szymon Gąsiński
 
 Electronics engineer based in Łódź, Poland. I design embedded and power electronics: schematics, PCB layout, component selection and manufacturing documentation, from requirements to production files.
 
