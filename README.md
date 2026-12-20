@@ -4,7 +4,7 @@ Electronics engineer based in Łódź, Poland. I design embedded and power elect
 
 Tools: Altium Designer · KiCad · Measurements · Embedded C · Electronics assembly
 
-Contact: [LinkedIn](www.linkedin.com/in/szymon-gąsiński-018732322) · [Email](szymon.gasinski.tel@gmail.com)
+Contact: [LinkedIn](https://www.linkedin.com/in/szymon-gąsiński-018732322) · [Email](szymon.gasinski.tel@gmail.com)
 
 ### Hardware Projects
 
